@@ -1,0 +1,2 @@
+model,train_samples,hidden_layers,epochs,learning_rate,batch_size,train_loss,val_loss,train_accuracy,val_accuracy,test_accuracy,test_loss
+exp2_model_A,500,[15],100,0.001,16,0.00428580678999424,0.6158878207206726,1.0,0.8579999804496765,0.8529999852180481,0.5890088081359863

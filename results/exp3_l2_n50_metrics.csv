@@ -1,0 +1,2 @@
+model,train_samples,hidden_layers,regularization,lambda,total_parameters,epochs,learning_rate,batch_size,train_accuracy,val_accuracy,test_accuracy,train_ce_loss,val_ce_loss,test_ce_loss,train_objective
+exp3_l2_n50,50,"[30, 30]",l2,0.0001,24790,100,0.001,16,1.0,0.6470000147819519,0.6579999923706055,0.01279432699084282,1.1445528268814087,1.1831934452056885,0.0205846300303936
